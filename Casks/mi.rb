@@ -2,11 +2,11 @@ cask "mi" do
   version "0.0.31"
   sha256 "c533a854a09404e3a47fe8121b8b393e74588a6dacac2e2c40702ae44ad13f7f"
 
-  url "https://github.com/open-software-network/os-orbty-mi-releases/releases/download/v#{version}/Mi_universal.dmg",
-      verified: "github.com/open-software-network/os-orbty-mi-releases/"
+  url "https://github.com/orbty-network/os-orbty-mi-releases/releases/download/v#{version}/Mi_universal.dmg",
+      verified: "github.com/orbty-network/os-orbty-mi-releases/"
   name "Mi"
   desc "AI assistant for meeting notes, dictation, and agent work"
-  homepage "https://zentek.com.br/mi"
+  homepage "https://orbty.io/mi"
 
   livecheck do
     url :url

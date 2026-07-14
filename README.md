@@ -1,15 +1,15 @@
-# Open Software Homebrew tap
+# Orbty Homebrew tap
 
-Homebrew casks for [Open Software](https://zentek.com.br) apps.
+Homebrew casks for [Orbty](https://orbty.io) apps.
 
 ## Install Mi
 
 ```sh
-brew install --cask open-software-network/tap/mi
+brew install --cask orbty-network/tap/mi
 ```
 
 Mi is an AI assistant for meeting notes, dictation, and agent work on macOS.
-Source: [open-software-network/os-orbty-mi](https://github.com/open-software-network/os-orbty-mi).
+Source: [orbty-network/os-orbty-mi](https://github.com/orbty-network/os-orbty-mi).
 
 The app updates itself, so `brew upgrade` is rarely needed. The cask version is
 bumped automatically by the Orbty-mi release pipeline.

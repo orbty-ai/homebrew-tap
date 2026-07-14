@@ -19,14 +19,14 @@ cask "mi" do
   app "Mi.app"
 
   uninstall launchctl: "ai.hermes.gateway",
-            quit:      "co.opensoftware.orbtymi"
+            quit:      "co.zentek.orbtymi"
 
   zap trash: [
-    "~/Library/Application Support/co.opensoftware.orbtymi",
-    "~/Library/Caches/co.opensoftware.orbtymi",
-    "~/Library/HTTPStorages/co.opensoftware.orbtymi",
-    "~/Library/Preferences/co.opensoftware.orbtymi.plist",
-    "~/Library/Saved Application State/co.opensoftware.orbtymi.savedState",
-    "~/Library/WebKit/co.opensoftware.orbtymi",
+    "~/Library/Application Support/co.zentek.orbtymi",
+    "~/Library/Caches/co.zentek.orbtymi",
+    "~/Library/HTTPStorages/co.zentek.orbtymi",
+    "~/Library/Preferences/co.zentek.orbtymi.plist",
+    "~/Library/Saved Application State/co.zentek.orbtymi.savedState",
+    "~/Library/WebKit/co.zentek.orbtymi",
   ]
 end

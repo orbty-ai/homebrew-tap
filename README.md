@@ -2,14 +2,14 @@
 
 Homebrew casks for [Open Software](https://opensoftware.co) apps.
 
-## Install June
+## Install Orbty-mi
 
 ```sh
-brew install --cask open-software-network/tap/june
+brew install --cask open-software-network/tap/orbty-mi
 ```
 
-June is an AI assistant for meeting notes, dictation, and agent work on macOS.
-Source: [open-software-network/os-june](https://github.com/open-software-network/os-june).
+Orbty-mi is an AI assistant for meeting notes, dictation, and agent work on macOS.
+Source: [open-software-network/os-orbty-mi](https://github.com/open-software-network/os-orbty-mi).
 
 The app updates itself, so `brew upgrade` is rarely needed. The cask version is
-bumped automatically by the June release pipeline.
+bumped automatically by the Orbty-mi release pipeline.

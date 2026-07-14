@@ -1,6 +1,6 @@
 # Open Software Homebrew tap
 
-Homebrew casks for [Open Software](https://opensoftware.co) apps.
+Homebrew casks for [Open Software](https://zentek.com.br) apps.
 
 ## Install Mi
 

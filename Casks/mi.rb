@@ -6,7 +6,7 @@ cask "mi" do
       verified: "github.com/open-software-network/os-orbty-mi-releases/"
   name "Mi"
   desc "AI assistant for meeting notes, dictation, and agent work"
-  homepage "https://opensoftware.co/mi"
+  homepage "https://zentek.com.br/mi"
 
   livecheck do
     url :url

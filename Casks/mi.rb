@@ -1,9 +1,9 @@
 cask "mi" do
   version "0.0.31"
-  sha256 "c533a854a09404e3a47fe8121b8b393e74588a6dacac2e2c40702ae44ad13f7f"
+  sha256 "4b9ea978840f150eeb13fad736a3a0339a3c083e03c14ad4c3b4c8d9ba3bdd06"
 
-  url "https://github.com/orbty-network/os-orbty-mi-releases/releases/download/v#{version}/Mi_universal.dmg",
-      verified: "github.com/orbty-network/os-orbty-mi-releases/"
+  url "https://github.com/orbty-ai/os-app-releases/releases/download/v#{version}/Mi_#{version}_aarch64.dmg",
+      verified: "github.com/orbty-ai/os-app-releases/"
   name "Mi"
   desc "AI assistant for meeting notes, dictation, and agent work"
   homepage "https://orbty.io/mi"
